@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Đang xác minh kết nối của bạn...",
+  "loading": "Đang tải...",
+  "javascript_required": "Bạn phải bật JavaScript để tiếp tục. Vui lòng kiểm tra cài đặt trình duyệt của bạn và các phần mở rộng chặn nội dung.",
+  "script_load_error": "Không thể tải thử thách JavaScript. Máy chủ có thể đang quá tải. Vui lòng tải lại trang để thử lại.",
+  "js_missing_feature": "Vui lòng bật",
+  "js_web_workers_error": "Trình duyệt của bạn không hỗ trợ Web Workers. Nếu bạn đã cài đặt các phần mở rộng như JShelter, vui lòng tắt chúng.",
+  "js_cookies_error": "Bạn phải cho phép cookie để tiếp tục. Vui lòng kiểm tra cài đặt trình duyệt của bạn và các phần mở rộng chặn nội dung.",
+  "js_calculation_error": "Truy cập bị từ chối",
+  "js_calculation_error_msg": "Không thể tính toán thử thách:",
+  "oh_noes": "Truy cập bị từ chối",
+  "go_home": "Về trang chủ",
+  "cookies_disabled": "Bạn phải bật cookie để tiếp tục. Vui lòng kiểm tra cài đặt trình duyệt của bạn và các phần mở rộng chặn nội dung",
+  "internal_server_error": "Vui lòng tải lại trang và thử lại sau. Yêu cầu không hợp lệ",
+  "invalid_redirect": "Chuyển hướng không hợp lệ",
+  "redirect_domain_not_allowed": "Tên miền chuyển hướng không được phép",
+  "client_error_browser": "Lỗi máy khách: Vui lòng đảm bảo trình duyệt của bạn đã được cập nhật lên phiên bản mới nhất và thử lại sau",
+  "authorization_required": "Yêu cầu xác thực",
+  "image_alt_pensive": "Linh vật Greedy",
+  "image_alt_reject": "Linh vật Greedy",
+  "powered_by": "Vận hành bởi"
+}

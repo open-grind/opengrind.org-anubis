@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "接続を確認しています...",
+  "loading": "読み込み中...",
+  "javascript_required": "続行するにはJavaScriptを有効にする必要があります。ブラウザの設定とコンテンツブロック拡張機能を確認してください。",
+  "script_load_error": "JavaScriptチャレンジを読み込めませんでした。サーバーが混雑している可能性があります。ページを再読み込みして、もう一度お試しください。",
+  "js_missing_feature": "次を有効にしてください:",
+  "js_web_workers_error": "お使いのブラウザはWeb Workersに対応していません。JShelterなどのプラグインをインストールしている場合は、無効にしてください。",
+  "js_cookies_error": "続行するにはCookieを許可する必要があります。ブラウザの設定とコンテンツブロック拡張機能を確認してください。",
+  "js_calculation_error": "アクセスが拒否されました",
+  "js_calculation_error_msg": "チャレンジの計算に失敗しました:",
+  "oh_noes": "アクセスが拒否されました",
+  "go_home": "ホームに戻る",
+  "cookies_disabled": "続行するにはCookieを有効にする必要があります。ブラウザの設定とコンテンツブロック拡張機能を確認してください",
+  "internal_server_error": "ページを再読み込みして、しばらくしてからもう一度お試しください。無効なリクエスト",
+  "invalid_redirect": "無効なリダイレクト",
+  "redirect_domain_not_allowed": "リダイレクト先のドメインは許可されていません",
+  "client_error_browser": "クライアントエラー: ブラウザが最新であることを確認して、しばらくしてからもう一度お試しください",
+  "authorization_required": "認証が必要です",
+  "image_alt_pensive": "マスコットのGreedy",
+  "image_alt_reject": "マスコットのGreedy",
+  "powered_by": "技術提供:"
+}

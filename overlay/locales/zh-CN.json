@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "正在验证您的连接...",
+  "loading": "加载中...",
+  "javascript_required": "您必须启用 JavaScript 才能继续。请检查浏览器设置和内容拦截扩展程序。",
+  "script_load_error": "无法加载 JavaScript 验证。服务器可能负载过高。请重新加载页面再试一次。",
+  "js_missing_feature": "请启用",
+  "js_web_workers_error": "您的浏览器不支持 Web Workers。如果您安装了 JShelter 之类的插件，请将其禁用。",
+  "js_cookies_error": "您必须允许 Cookie 才能继续。请检查浏览器设置和内容拦截扩展程序。",
+  "js_calculation_error": "访问被拒绝",
+  "js_calculation_error_msg": "验证计算失败:",
+  "oh_noes": "访问被拒绝",
+  "go_home": "返回首页",
+  "cookies_disabled": "您必须启用 Cookie 才能继续。请检查浏览器设置和内容拦截扩展程序",
+  "internal_server_error": "请重新加载页面并稍后再试。无效的请求",
+  "invalid_redirect": "无效的重定向",
+  "redirect_domain_not_allowed": "不允许重定向到该域名",
+  "client_error_browser": "客户端错误：请确保您的浏览器是最新版本，并稍后再试",
+  "authorization_required": "需要认证",
+  "image_alt_pensive": "吉祥物 Greedy",
+  "image_alt_reject": "吉祥物 Greedy",
+  "powered_by": "技术支持:"
+}

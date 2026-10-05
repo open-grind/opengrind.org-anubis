@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Verifying your connection...",
+  "loading": "Loading...",
+  "javascript_required": "You must enable JavaScript to continue. Check your browser's settings and your content blocking extensions.",
+  "script_load_error": "Couldn't load JavaScript challenge. The server may be overloaded. Please reload the page to try again.",
+  "js_missing_feature": "Please enable",
+  "js_web_workers_error": "Your browser doesn't support web workers. If you have plugins such as JShelter installed, please disable them.",
+  "js_cookies_error": "You must allow cookies to continue. Check your browser's settings and your content blocking extensions.",
+  "js_calculation_error": "Access denied",
+  "js_calculation_error_msg": "Failed to calculate challenge:",
+  "oh_noes": "Access denied",
+  "go_home": "Go home",
+  "cookies_disabled": "You must enable cookies to continue. Check your browser's settings and your content blocking extensions",
+  "internal_server_error": "Please reload the page and try again later. Invalid request",
+  "invalid_redirect": "Invalid redirect",
+  "redirect_domain_not_allowed": "Redirect domain not allowed",
+  "client_error_browser": "Client Error: Please ensure your browser is up to date and try again later",
+  "authorization_required": "Authorization required",
+  "image_alt_pensive": "Greedy mascot",
+  "image_alt_reject": "Greedy mascot",
+  "powered_by": "Powered by"
+}

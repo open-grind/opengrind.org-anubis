@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Tikrinamas jūsų ryšys...",
+  "loading": "Įkeliama...",
+  "javascript_required": "Norėdami tęsti, turite įjungti „JavaScript“. Patikrinkite naršyklės nustatymus ir turinio blokavimo plėtinius.",
+  "script_load_error": "Nepavyko įkelti „JavaScript“ iššūkio. Gali būti, kad serveris perkrautas. Prašom įkelti tinklalapį iš naujo ir bandyti dar kartą.",
+  "js_missing_feature": "Prašom įjungti:",
+  "js_web_workers_error": "Jūsų naršyklė nepalaiko „Web Workers“ technologijos. Jei esate įdiegę įskiepių, pavyzdžiui, „JShelter“, prašom juos išjungti.",
+  "js_cookies_error": "Norėdami tęsti, turite leisti slapukus. Patikrinkite naršyklės nustatymus ir turinio blokavimo plėtinius.",
+  "js_calculation_error": "Prieiga uždrausta",
+  "js_calculation_error_msg": "Nepavyko išspręsti iššūkio:",
+  "oh_noes": "Prieiga uždrausta",
+  "go_home": "Į pradžios puslapį",
+  "cookies_disabled": "Norėdami tęsti, turite įjungti slapukus. Patikrinkite naršyklės nustatymus ir turinio blokavimo plėtinius",
+  "internal_server_error": "Prašom įkelti tinklalapį iš naujo ir vėliau bandyti dar kartą. Netinkama užklausa",
+  "invalid_redirect": "Netinkamas nukreipimas",
+  "redirect_domain_not_allowed": "Nukreipimo domenas neleistinas",
+  "client_error_browser": "Kliento klaida: įsitikinkite, kad jūsų naršyklė atnaujinta, ir vėliau bandykite dar kartą",
+  "authorization_required": "Būtinas leidimas",
+  "image_alt_pensive": "Talismanas Greedy",
+  "image_alt_reject": "Talismanas Greedy",
+  "powered_by": "Sukurta naudojant"
+}

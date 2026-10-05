@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Vérification de votre connexion...",
+  "loading": "Chargement...",
+  "javascript_required": "Vous devez activer JavaScript pour continuer. Vérifiez les paramètres de votre navigateur et vos extensions de blocage de contenu.",
+  "script_load_error": "Impossible de charger le défi JavaScript. Le serveur est peut-être surchargé. Veuillez recharger la page pour réessayer.",
+  "js_missing_feature": "Veuillez activer la fonctionnalité suivante :",
+  "js_web_workers_error": "Votre navigateur ne prend pas en charge les web workers. Si vous avez installé des modules complémentaires comme JShelter, veuillez les désactiver.",
+  "js_cookies_error": "Vous devez autoriser les cookies pour continuer. Vérifiez les paramètres de votre navigateur et vos extensions de blocage de contenu.",
+  "js_calculation_error": "Accès refusé",
+  "js_calculation_error_msg": "Échec du calcul du défi :",
+  "oh_noes": "Accès refusé",
+  "go_home": "Retour à l'accueil",
+  "cookies_disabled": "Vous devez activer les cookies pour continuer. Vérifiez les paramètres de votre navigateur et vos extensions de blocage de contenu",
+  "internal_server_error": "Veuillez recharger la page et réessayer plus tard. Requête invalide",
+  "invalid_redirect": "Redirection invalide",
+  "redirect_domain_not_allowed": "Domaine de redirection non autorisé",
+  "client_error_browser": "Erreur client : veuillez vous assurer que votre navigateur est à jour et réessayer plus tard",
+  "authorization_required": "Autorisation requise",
+  "image_alt_pensive": "Mascotte Greedy",
+  "image_alt_reject": "Mascotte Greedy",
+  "powered_by": "Propulsé par"
+}

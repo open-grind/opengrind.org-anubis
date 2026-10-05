@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Tarkistetaan yhteyttäsi...",
+  "loading": "Ladataan...",
+  "javascript_required": "Jatkaaksesi sinun on otettava JavaScript käyttöön. Tarkista selaimesi asetukset ja sisältöä estävät laajennukset.",
+  "script_load_error": "JavaScript-haastetta ei voitu ladata. Palvelin saattaa olla ylikuormittunut. Lataa sivu uudelleen ja yritä uudestaan.",
+  "js_missing_feature": "Ota käyttöön:",
+  "js_web_workers_error": "Selaimesi ei tue Web Workers -ominaisuutta. Jos olet asentanut JShelterin kaltaisia liitännäisiä, poista ne käytöstä.",
+  "js_cookies_error": "Jatkaaksesi sinun on sallittava evästeet. Tarkista selaimesi asetukset ja sisältöä estävät laajennukset.",
+  "js_calculation_error": "Pääsy estetty",
+  "js_calculation_error_msg": "Haasteen laskeminen epäonnistui:",
+  "oh_noes": "Pääsy estetty",
+  "go_home": "Siirry etusivulle",
+  "cookies_disabled": "Jatkaaksesi sinun on otettava evästeet käyttöön. Tarkista selaimesi asetukset ja sisältöä estävät laajennukset",
+  "internal_server_error": "Lataa sivu uudelleen ja yritä myöhemmin uudestaan. Virheellinen pyyntö",
+  "invalid_redirect": "Virheellinen uudelleenohjaus",
+  "redirect_domain_not_allowed": "Uudelleenohjauksen verkkotunnus ei ole sallittu",
+  "client_error_browser": "Asiakasvirhe: varmista, että selaimesi on ajan tasalla, ja yritä myöhemmin uudelleen",
+  "authorization_required": "Valtuutus vaaditaan",
+  "image_alt_pensive": "Greedy-maskotti",
+  "image_alt_reject": "Greedy-maskotti",
+  "powered_by": "Voimanlähteenä"
+}

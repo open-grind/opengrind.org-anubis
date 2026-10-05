@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="{{ .Lang }}">
+	<head>
+		{{ Without .Head "link" "style" }}
+	</head>
+	<body id="top">
+		<main>
+			{{ Without .Content "details" "#progress" }}
+			<div class="progress-slot">{{ Select .Content "#progress" }}</div>
+		</main>
+		<footer>{{ .T "powered_by" }} <a href="https://git.opengrind.org/open-grind/opengrind.org-anubis">Anubis</a></footer>
+	</body>
+</html>

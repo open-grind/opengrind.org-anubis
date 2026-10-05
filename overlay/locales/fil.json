@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Sinusuri ang iyong koneksyon...",
+  "loading": "Naglo-load...",
+  "javascript_required": "Kailangan mong paganahin ang JavaScript upang magpatuloy. Suriin ang mga setting ng iyong browser at ang iyong mga extension na humaharang sa content.",
+  "script_load_error": "Hindi ma-load ang JavaScript na hamon. Maaaring sobra ang load ng server. Mangyaring i-reload ang pahina upang subukang muli.",
+  "js_missing_feature": "Mangyaring paganahin ang",
+  "js_web_workers_error": "Hindi sinusuportahan ng iyong browser ang web workers. Kung may naka-install kang mga plugin tulad ng JShelter, mangyaring i-disable ang mga ito.",
+  "js_cookies_error": "Kailangan mong payagan ang cookies upang magpatuloy. Suriin ang mga setting ng iyong browser at ang iyong mga extension na humaharang sa content.",
+  "js_calculation_error": "Tinanggihan ang access",
+  "js_calculation_error_msg": "Nabigong ikalkula ang hamon:",
+  "oh_noes": "Tinanggihan ang access",
+  "go_home": "Pumunta sa home page",
+  "cookies_disabled": "Kailangan mong paganahin ang cookies upang magpatuloy. Suriin ang mga setting ng iyong browser at ang iyong mga extension na humaharang sa content",
+  "internal_server_error": "Mangyaring i-reload ang pahina at subukang muli mamaya. Hindi wastong kahilingan",
+  "invalid_redirect": "Hindi wastong redirect",
+  "redirect_domain_not_allowed": "Hindi pinapayagan ang redirect domain",
+  "client_error_browser": "Error sa Kliyente: Pakitiyak na napapanahon ang iyong browser at subukang muli sa ibang pagkakataon",
+  "authorization_required": "Kinakailangan ang awtorisasyon",
+  "image_alt_pensive": "Mascot na si Greedy",
+  "image_alt_reject": "Mascot na si Greedy",
+  "powered_by": "Pinapagana ng"
+}

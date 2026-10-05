@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Kontrollerer tilkoplinga di...",
+  "loading": "Lastar inn...",
+  "javascript_required": "Du må skru på JavaScript for å halda fram. Sjekk innstillingane i nettlesaren og tillegga dine som blokkerer innhald.",
+  "script_load_error": "Fekk ikkje lasta inn JavaScript-utfordringa. Tenaren kan vera overbelasta. Last inn sida på nytt for å prøva igjen.",
+  "js_missing_feature": "Skru på",
+  "js_web_workers_error": "Nettlesaren din støttar ikkje Web Workers. Om du har installert tillegg som JShelter, må du skru dei av.",
+  "js_cookies_error": "Du må tillata infokapslar for å halda fram. Sjekk innstillingane i nettlesaren og tillegga dine som blokkerer innhald.",
+  "js_calculation_error": "Tilgang nekta",
+  "js_calculation_error_msg": "Fekk ikkje rekna ut utfordringa:",
+  "oh_noes": "Tilgang nekta",
+  "go_home": "Til framsida",
+  "cookies_disabled": "Du må skru på infokapslar for å halda fram. Sjekk innstillingane i nettlesaren og tillegga dine som blokkerer innhald",
+  "internal_server_error": "Last inn sida på nytt og prøv igjen seinare. Ugyldig førespurnad",
+  "invalid_redirect": "Ugyldig vidaresending",
+  "redirect_domain_not_allowed": "Vidaresendingsdomenet er ikkje tillate",
+  "client_error_browser": "Klientfeil: Sjå til at nettlesaren din er oppdatert, og prøv igjen seinare",
+  "authorization_required": "Autorisasjon krevst",
+  "image_alt_pensive": "Maskoten Greedy",
+  "image_alt_reject": "Maskoten Greedy",
+  "powered_by": "Driven av"
+}

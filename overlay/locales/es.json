@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Verificando tu conexión...",
+  "loading": "Cargando...",
+  "javascript_required": "Debes habilitar JavaScript para continuar. Revisa la configuración de tu navegador y tus extensiones de bloqueo de contenido.",
+  "script_load_error": "No se pudo cargar el desafío de JavaScript. Es posible que el servidor esté sobrecargado. Recarga la página para intentarlo de nuevo.",
+  "js_missing_feature": "Habilita la siguiente función:",
+  "js_web_workers_error": "Tu navegador no admite web workers. Si tienes instalados complementos como JShelter, desactívalos.",
+  "js_cookies_error": "Debes permitir las cookies para continuar. Revisa la configuración de tu navegador y tus extensiones de bloqueo de contenido.",
+  "js_calculation_error": "Acceso denegado",
+  "js_calculation_error_msg": "No se pudo calcular el desafío:",
+  "oh_noes": "Acceso denegado",
+  "go_home": "Ir al inicio",
+  "cookies_disabled": "Debes habilitar las cookies para continuar. Revisa la configuración de tu navegador y tus extensiones de bloqueo de contenido",
+  "internal_server_error": "Recarga la página e inténtalo de nuevo más tarde. Solicitud no válida",
+  "invalid_redirect": "Redirección no válida",
+  "redirect_domain_not_allowed": "Dominio de redirección no permitido",
+  "client_error_browser": "Error del cliente: asegúrate de que tu navegador esté actualizado e inténtalo de nuevo más tarde",
+  "authorization_required": "Se requiere autorización",
+  "image_alt_pensive": "Mascota Greedy",
+  "image_alt_reject": "Mascota Greedy",
+  "powered_by": "Con la tecnología de"
+}

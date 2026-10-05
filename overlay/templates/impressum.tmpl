@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="{{ .Lang }}">
+	<head>
+		{{ Without .Head "link" "style" "script" }}
+	</head>
+	<body id="top">
+		<main>
+			{{ .Content }}
+		</main>
+		<footer>{{ .T "powered_by" }} <a href="https://git.opengrind.org/open-grind/opengrind.org-anubis">Anubis</a></footer>
+	</body>
+</html>

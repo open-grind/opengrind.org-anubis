@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Ověřujeme vaše připojení...",
+  "loading": "Načítání...",
+  "javascript_required": "Pro pokračování musíte povolit JavaScript. Zkontrolujte nastavení prohlížeče a rozšíření pro blokování obsahu.",
+  "script_load_error": "Nepodařilo se načíst výzvu v JavaScriptu. Server může být přetížený. Obnovte prosím stránku a zkuste to znovu.",
+  "js_missing_feature": "Povolte prosím",
+  "js_web_workers_error": "Váš prohlížeč nepodporuje Web Workers. Pokud máte nainstalované doplňky, jako je JShelter, vypněte je prosím.",
+  "js_cookies_error": "Pro pokračování musíte povolit cookies. Zkontrolujte nastavení prohlížeče a rozšíření pro blokování obsahu.",
+  "js_calculation_error": "Přístup zamítnut",
+  "js_calculation_error_msg": "Nepodařilo se vypočítat výzvu:",
+  "oh_noes": "Přístup zamítnut",
+  "go_home": "Na úvodní stránku",
+  "cookies_disabled": "Pro pokračování musíte povolit cookies. Zkontrolujte nastavení prohlížeče a rozšíření pro blokování obsahu",
+  "internal_server_error": "Obnovte prosím stránku a zkuste to znovu později. Neplatný požadavek",
+  "invalid_redirect": "Neplatné přesměrování",
+  "redirect_domain_not_allowed": "Doména přesměrování není povolena",
+  "client_error_browser": "Chyba klienta: ujistěte se prosím, že máte aktuální verzi prohlížeče, a zkuste to znovu později",
+  "authorization_required": "Vyžadována autorizace",
+  "image_alt_pensive": "Maskot Greedy",
+  "image_alt_reject": "Maskot Greedy",
+  "powered_by": "Pohání"
+}

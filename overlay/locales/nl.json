@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Je verbinding wordt gecontroleerd...",
+  "loading": "Laden...",
+  "javascript_required": "Je moet JavaScript inschakelen om verder te gaan. Controleer je browserinstellingen en je extensies voor het blokkeren van inhoud.",
+  "script_load_error": "De JavaScript-controle kon niet worden geladen. De server is mogelijk overbelast. Laad de pagina opnieuw om het nog eens te proberen.",
+  "js_missing_feature": "Activeer",
+  "js_web_workers_error": "Je browser ondersteunt geen Web Workers. Als je plugins zoals JShelter hebt geïnstalleerd, schakel deze dan uit.",
+  "js_cookies_error": "Je moet cookies toestaan om verder te gaan. Controleer je browserinstellingen en je extensies voor het blokkeren van inhoud.",
+  "js_calculation_error": "Toegang geweigerd",
+  "js_calculation_error_msg": "Berekenen van de controle mislukt:",
+  "oh_noes": "Toegang geweigerd",
+  "go_home": "Naar de startpagina",
+  "cookies_disabled": "Je moet cookies inschakelen om verder te gaan. Controleer je browserinstellingen en je extensies voor het blokkeren van inhoud",
+  "internal_server_error": "Laad de pagina opnieuw en probeer het later nog eens. Ongeldig verzoek",
+  "invalid_redirect": "Ongeldige omleiding",
+  "redirect_domain_not_allowed": "Omleidingsdomein niet toegestaan",
+  "client_error_browser": "Clientfout: controleer of je browser up-to-date is en probeer het later opnieuw",
+  "authorization_required": "Autorisatie vereist",
+  "image_alt_pensive": "Mascotte Greedy",
+  "image_alt_reject": "Mascotte Greedy",
+  "powered_by": "Mogelijk gemaakt door"
+}

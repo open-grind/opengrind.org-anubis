@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Kontrollime sinu ühendust...",
+  "loading": "Laadimine...",
+  "javascript_required": "Jätkamiseks pead lubama JavaScripti. Kontrolli oma brauseri seadeid ja sisu blokeerivaid laiendusi.",
+  "script_load_error": "JavaScripti kontrolli ei õnnestunud laadida. Server võib olla ülekoormatud. Palun värskenda lehte, et uuesti proovida.",
+  "js_missing_feature": "Palun luba:",
+  "js_web_workers_error": "Sinu brauser ei toeta tehnoloogiat Web Workers. Kui sul on paigaldatud pluginaid, näiteks JShelter, palun lülita need välja.",
+  "js_cookies_error": "Jätkamiseks pead lubama küpsised. Kontrolli oma brauseri seadeid ja sisu blokeerivaid laiendusi.",
+  "js_calculation_error": "Ligipääs keelatud",
+  "js_calculation_error_msg": "Kontrolli arvutamine ebaõnnestus:",
+  "oh_noes": "Ligipääs keelatud",
+  "go_home": "Mine avalehele",
+  "cookies_disabled": "Jätkamiseks pead lubama küpsised. Kontrolli oma brauseri seadeid ja sisu blokeerivaid laiendusi",
+  "internal_server_error": "Palun värskenda lehte ja proovi hiljem uuesti. Vigane päring",
+  "invalid_redirect": "Vigane ümbersuunamine",
+  "redirect_domain_not_allowed": "Ümbersuunamise domeen pole lubatud",
+  "client_error_browser": "Kliendipoolne viga: palun veendu, et sinu brauser on ajakohane, ja proovi hiljem uuesti",
+  "authorization_required": "Autoriseerimine on nõutav",
+  "image_alt_pensive": "Maskott Greedy",
+  "image_alt_reject": "Maskott Greedy",
+  "powered_by": "Töötab tarkvaraga"
+}

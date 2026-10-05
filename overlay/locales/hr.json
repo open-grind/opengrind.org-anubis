@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Provjeravamo vašu vezu...",
+  "loading": "Učitavanje...",
+  "javascript_required": "Za nastavak morate omogućiti JavaScript. Provjerite postavke preglednika i dodatke za blokiranje sadržaja.",
+  "script_load_error": "Učitavanje JavaScript provjere nije uspjelo. Poslužitelj je možda preopterećen. Molimo osvježite stranicu za novi pokušaj.",
+  "js_missing_feature": "Molimo omogućite",
+  "js_web_workers_error": "Vaš preglednik ne podržava Web Workers. Ako imate instalirane dodatke kao što je JShelter, molimo onemogućite ih.",
+  "js_cookies_error": "Za nastavak morate dopustiti kolačiće. Provjerite postavke preglednika i dodatke za blokiranje sadržaja.",
+  "js_calculation_error": "Pristup odbijen",
+  "js_calculation_error_msg": "Izračun provjere nije uspio:",
+  "oh_noes": "Pristup odbijen",
+  "go_home": "Na naslovnicu",
+  "cookies_disabled": "Za nastavak morate omogućiti kolačiće. Provjerite postavke preglednika i dodatke za blokiranje sadržaja",
+  "internal_server_error": "Molimo osvježite stranicu i pokušajte ponovno kasnije. Nevažeći zahtjev",
+  "invalid_redirect": "Nevažeće preusmjeravanje",
+  "redirect_domain_not_allowed": "Domena preusmjeravanja nije dopuštena",
+  "client_error_browser": "Pogreška klijenta: molimo provjerite je li vaš preglednik ažuriran i pokušajte ponovno kasnije",
+  "authorization_required": "Potrebna je autorizacija",
+  "image_alt_pensive": "Maskota Greedy",
+  "image_alt_reject": "Maskota Greedy",
+  "powered_by": "Pokreće"
+}

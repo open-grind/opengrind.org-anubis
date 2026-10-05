@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Bağlantınız doğrulanıyor...",
+  "loading": "Yükleniyor...",
+  "javascript_required": "Devam etmek için JavaScript’i etkinleştirmeniz gerekiyor. Tarayıcı ayarlarınızı ve içerik engelleme uzantılarınızı kontrol edin.",
+  "script_load_error": "JavaScript doğrulaması yüklenemedi. Sunucu aşırı yüklenmiş olabilir. Lütfen tekrar denemek için sayfayı yeniden yükleyin.",
+  "js_missing_feature": "Lütfen şunu etkinleştirin:",
+  "js_web_workers_error": "Tarayıcınız Web Workers özelliğini desteklemiyor. JShelter gibi eklentiler yüklüyse lütfen bunları devre dışı bırakın.",
+  "js_cookies_error": "Devam etmek için çerezlere izin vermeniz gerekiyor. Tarayıcı ayarlarınızı ve içerik engelleme uzantılarınızı kontrol edin.",
+  "js_calculation_error": "Erişim reddedildi",
+  "js_calculation_error_msg": "Doğrulama hesaplaması başarısız oldu:",
+  "oh_noes": "Erişim reddedildi",
+  "go_home": "Ana sayfaya git",
+  "cookies_disabled": "Devam etmek için çerezleri etkinleştirmeniz gerekiyor. Tarayıcı ayarlarınızı ve içerik engelleme uzantılarınızı kontrol edin",
+  "internal_server_error": "Lütfen sayfayı yeniden yükleyin ve daha sonra tekrar deneyin. Geçersiz istek",
+  "invalid_redirect": "Geçersiz yönlendirme",
+  "redirect_domain_not_allowed": "Yönlendirme alan adına izin verilmiyor",
+  "client_error_browser": "İstemci hatası: Lütfen tarayıcınızın güncel olduğundan emin olun ve daha sonra tekrar deneyin",
+  "authorization_required": "Yetkilendirme gerekli",
+  "image_alt_pensive": "Greedy maskotu",
+  "image_alt_reject": "Greedy maskotu",
+  "powered_by": "Altyapı:"
+}

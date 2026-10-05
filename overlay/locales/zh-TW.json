@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "正在驗證您的連線...",
+  "loading": "載入中...",
+  "javascript_required": "您必須啟用 JavaScript 才能繼續。請檢查瀏覽器設定與內容封鎖擴充功能。",
+  "script_load_error": "無法載入 JavaScript 驗證。伺服器可能負載過高。請重新載入頁面再試一次。",
+  "js_missing_feature": "請啟用",
+  "js_web_workers_error": "您的瀏覽器不支援 Web Workers。如果您安裝了 JShelter 之類的外掛，請將其停用。",
+  "js_cookies_error": "您必須允許 Cookie 才能繼續。請檢查瀏覽器設定與內容封鎖擴充功能。",
+  "js_calculation_error": "存取遭拒",
+  "js_calculation_error_msg": "驗證計算失敗:",
+  "oh_noes": "存取遭拒",
+  "go_home": "回首頁",
+  "cookies_disabled": "您必須啟用 Cookie 才能繼續。請檢查瀏覽器設定與內容封鎖擴充功能",
+  "internal_server_error": "請重新載入頁面並稍後再試。無效的請求",
+  "invalid_redirect": "無效的重新導向",
+  "redirect_domain_not_allowed": "不允許重新導向至此網域",
+  "client_error_browser": "用戶端錯誤：請確認您的瀏覽器為最新版本，並稍後再試",
+  "authorization_required": "需要認證",
+  "image_alt_pensive": "吉祥物 Greedy",
+  "image_alt_reject": "吉祥物 Greedy",
+  "powered_by": "技術支援:"
+}

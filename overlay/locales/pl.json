@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Sprawdzamy Twoje połączenie...",
+  "loading": "Ładowanie...",
+  "javascript_required": "Aby kontynuować, musisz włączyć JavaScript. Sprawdź ustawienia przeglądarki i rozszerzenia blokujące treści.",
+  "script_load_error": "Nie udało się wczytać skryptu weryfikacyjnego JavaScript. Serwer może być przeciążony. Odśwież stronę, aby spróbować ponownie.",
+  "js_missing_feature": "Włącz",
+  "js_web_workers_error": "Twoja przeglądarka nie obsługuje Web Workers. Jeśli masz zainstalowane wtyczki takie jak JShelter, wyłącz je.",
+  "js_cookies_error": "Aby kontynuować, musisz zezwolić na ciasteczka. Sprawdź ustawienia przeglądarki i rozszerzenia blokujące treści.",
+  "js_calculation_error": "Odmowa dostępu",
+  "js_calculation_error_msg": "Nie udało się obliczyć zadania:",
+  "oh_noes": "Odmowa dostępu",
+  "go_home": "Strona główna",
+  "cookies_disabled": "Aby kontynuować, musisz włączyć ciasteczka. Sprawdź ustawienia przeglądarki i rozszerzenia blokujące treści",
+  "internal_server_error": "Odśwież stronę i spróbuj ponownie później. Nieprawidłowe żądanie",
+  "invalid_redirect": "Nieprawidłowe przekierowanie",
+  "redirect_domain_not_allowed": "Niedozwolona domena przekierowania",
+  "client_error_browser": "Błąd klienta: upewnij się, że Twoja przeglądarka jest aktualna, i spróbuj ponownie później",
+  "authorization_required": "Wymagana autoryzacja",
+  "image_alt_pensive": "Maskotka Greedy",
+  "image_alt_reject": "Maskotka Greedy",
+  "powered_by": "Działa na silniku"
+}

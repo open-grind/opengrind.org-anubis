@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Kontrollerer tilkoblingen din...",
+  "loading": "Laster inn...",
+  "javascript_required": "Du må slå på JavaScript for å fortsette. Sjekk nettleserinnstillingene og tilleggene dine som blokkerer innhold.",
+  "script_load_error": "Kunne ikke laste inn JavaScript-utfordringen. Serveren kan være overbelastet. Last inn siden på nytt for å prøve igjen.",
+  "js_missing_feature": "Slå på",
+  "js_web_workers_error": "Nettleseren din støtter ikke Web Workers. Hvis du har installert tillegg som JShelter, må du slå dem av.",
+  "js_cookies_error": "Du må tillate informasjonskapsler for å fortsette. Sjekk nettleserinnstillingene og tilleggene dine som blokkerer innhold.",
+  "js_calculation_error": "Tilgang nektet",
+  "js_calculation_error_msg": "Kunne ikke beregne utfordringen:",
+  "oh_noes": "Tilgang nektet",
+  "go_home": "Til forsiden",
+  "cookies_disabled": "Du må slå på informasjonskapsler for å fortsette. Sjekk nettleserinnstillingene og tilleggene dine som blokkerer innhold",
+  "internal_server_error": "Last inn siden på nytt og prøv igjen senere. Ugyldig forespørsel",
+  "invalid_redirect": "Ugyldig omdirigering",
+  "redirect_domain_not_allowed": "Omdirigeringsdomenet er ikke tillatt",
+  "client_error_browser": "Klientfeil: Sørg for at nettleseren din er oppdatert, og prøv igjen senere",
+  "authorization_required": "Autorisasjon kreves",
+  "image_alt_pensive": "Maskoten Greedy",
+  "image_alt_reject": "Maskoten Greedy",
+  "powered_by": "Drevet av"
+}

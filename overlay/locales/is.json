@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Sannreyni tenginguna þína...",
+  "loading": "Hleður...",
+  "javascript_required": "Þú verður að virkja JavaScript til að halda áfram. Athugaðu stillingar vafrans þíns og viðbætur sem loka á efni.",
+  "script_load_error": "Ekki tókst að hlaða inn JavaScript-áskoruninni. Vefþjónninn gæti verið undir of miklu álagi. Endurlestu síðuna til að reyna aftur.",
+  "js_missing_feature": "Vinsamlega virkjaðu",
+  "js_web_workers_error": "Vafrinn þinn styður ekki Web Workers. Ef þú ert með viðbætur á borð við JShelter uppsettar skaltu gera þær óvirkar.",
+  "js_cookies_error": "Þú verður að leyfa vefkökur til að halda áfram. Athugaðu stillingar vafrans þíns og viðbætur sem loka á efni.",
+  "js_calculation_error": "Aðgangi hafnað",
+  "js_calculation_error_msg": "Ekki tókst að reikna áskorunina:",
+  "oh_noes": "Aðgangi hafnað",
+  "go_home": "Fara á forsíðu",
+  "cookies_disabled": "Þú verður að virkja vefkökur til að halda áfram. Athugaðu stillingar vafrans þíns og viðbætur sem loka á efni",
+  "internal_server_error": "Endurlestu síðuna og reyndu aftur síðar. Ógild beiðni",
+  "invalid_redirect": "Ógild endurbeining",
+  "redirect_domain_not_allowed": "Lén endurbeiningar er ekki leyft",
+  "client_error_browser": "Biðlaravilla: Gakktu úr skugga um að vafrinn þinn sé uppfærður og reyndu aftur síðar",
+  "authorization_required": "Heimildar krafist",
+  "image_alt_pensive": "Lukkudýrið Greedy",
+  "image_alt_reject": "Lukkudýrið Greedy",
+  "powered_by": "Keyrt á"
+}

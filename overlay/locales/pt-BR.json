@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Verificando sua conexão...",
+  "loading": "Carregando...",
+  "javascript_required": "Você precisa habilitar o JavaScript para continuar. Verifique as configurações do seu navegador e suas extensões de bloqueio de conteúdo.",
+  "script_load_error": "Não foi possível carregar a validação em JavaScript. O servidor pode estar sobrecarregado. Recarregue a página para tentar novamente.",
+  "js_missing_feature": "Habilite o seguinte recurso:",
+  "js_web_workers_error": "Seu navegador não é compatível com web workers. Se você tiver plugins como o JShelter instalados, desative-os.",
+  "js_cookies_error": "Você precisa permitir os cookies para continuar. Verifique as configurações do seu navegador e suas extensões de bloqueio de conteúdo.",
+  "js_calculation_error": "Acesso negado",
+  "js_calculation_error_msg": "Falha ao calcular a validação:",
+  "oh_noes": "Acesso negado",
+  "go_home": "Ir para a página inicial",
+  "cookies_disabled": "Você precisa habilitar os cookies para continuar. Verifique as configurações do seu navegador e suas extensões de bloqueio de conteúdo",
+  "internal_server_error": "Recarregue a página e tente novamente mais tarde. Solicitação inválida",
+  "invalid_redirect": "Redirecionamento inválido",
+  "redirect_domain_not_allowed": "Domínio de redirecionamento não permitido",
+  "client_error_browser": "Erro do cliente: verifique se seu navegador está atualizado e tente novamente mais tarde",
+  "authorization_required": "Autorização necessária",
+  "image_alt_pensive": "Mascote Greedy",
+  "image_alt_reject": "Mascote Greedy",
+  "powered_by": "Desenvolvido com"
+}

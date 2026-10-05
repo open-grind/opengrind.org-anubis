@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Verifierar din anslutning...",
+  "loading": "Laddar...",
+  "javascript_required": "Du måste aktivera JavaScript för att fortsätta. Kontrollera webbläsarens inställningar och dina tillägg för innehållsblockering.",
+  "script_load_error": "Det gick inte att ladda JavaScript-utmaningen. Servern kan vara överbelastad. Ladda om sidan för att försöka igen.",
+  "js_missing_feature": "Aktivera",
+  "js_web_workers_error": "Din webbläsare har inte stöd för Web Workers. Om du har installerat tillägg som JShelter ska du inaktivera dem.",
+  "js_cookies_error": "Du måste tillåta cookies för att fortsätta. Kontrollera webbläsarens inställningar och dina tillägg för innehållsblockering.",
+  "js_calculation_error": "Åtkomst nekad",
+  "js_calculation_error_msg": "Det gick inte att beräkna utmaningen:",
+  "oh_noes": "Åtkomst nekad",
+  "go_home": "Till startsidan",
+  "cookies_disabled": "Du måste aktivera cookies för att fortsätta. Kontrollera webbläsarens inställningar och dina tillägg för innehållsblockering",
+  "internal_server_error": "Ladda om sidan och försök igen senare. Ogiltig begäran",
+  "invalid_redirect": "Ogiltig omdirigering",
+  "redirect_domain_not_allowed": "Omdirigeringsdomänen är inte tillåten",
+  "client_error_browser": "Klientfel: Kontrollera att din webbläsare är uppdaterad och försök igen senare",
+  "authorization_required": "Auktorisering krävs",
+  "image_alt_pensive": "Maskoten Greedy",
+  "image_alt_reject": "Maskoten Greedy",
+  "powered_by": "Drivs av"
+}

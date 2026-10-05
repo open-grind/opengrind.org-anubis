@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Zure konexioa egiaztatzen...",
+  "loading": "Kargatzen...",
+  "javascript_required": "JavaScript gaitu behar duzu jarraitzeko. Egiaztatu zure nabigatzailearen ezarpenak eta edukia blokeatzeko hedapenak.",
+  "script_load_error": "Ezin izan da JavaScript erronka kargatu. Baliteke zerbitzaria gainkargatuta egotea. Birkargatu orria berriro saiatzeko.",
+  "js_missing_feature": "Gaitu honako ezaugarri hau:",
+  "js_web_workers_error": "Zure nabigatzaileak ez ditu web workers delakoak onartzen. JShelter bezalako pluginak instalatuta badituzu, desgaitu itzazu.",
+  "js_cookies_error": "Cookieak baimendu behar dituzu jarraitzeko. Egiaztatu zure nabigatzailearen ezarpenak eta edukia blokeatzeko hedapenak.",
+  "js_calculation_error": "Sarbidea ukatuta",
+  "js_calculation_error_msg": "Ezin izan da erronka kalkulatu:",
+  "oh_noes": "Sarbidea ukatuta",
+  "go_home": "Joan hasierara",
+  "cookies_disabled": "Cookieak gaitu behar dituzu jarraitzeko. Egiaztatu zure nabigatzailearen ezarpenak eta edukia blokeatzeko hedapenak",
+  "internal_server_error": "Birkargatu orria eta saiatu berriro geroago. Eskaera baliogabea",
+  "invalid_redirect": "Berbideraketa baliogabea",
+  "redirect_domain_not_allowed": "Berbideraketa-domeinua ez dago baimenduta",
+  "client_error_browser": "Bezeroaren errorea: ziurtatu nabigatzailea eguneratuta duzula eta saiatu berriro geroago",
+  "authorization_required": "Baimena beharrezkoa da",
+  "image_alt_pensive": "Greedy maskota",
+  "image_alt_reject": "Greedy maskota",
+  "powered_by": "Teknologia:"
+}

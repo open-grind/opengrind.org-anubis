@@ -1,0 +1,22 @@
+{
+  "making_sure_not_bot": "Deine Verbindung wird überprüft …",
+  "loading": "Wird geladen …",
+  "javascript_required": "Du musst JavaScript aktivieren, um fortzufahren. Überprüfe deine Browsereinstellungen und deine Erweiterungen zum Blockieren von Inhalten.",
+  "script_load_error": "Die JavaScript-Prüfung konnte nicht geladen werden. Der Server ist möglicherweise überlastet. Bitte lade die Seite neu, um es erneut zu versuchen.",
+  "js_missing_feature": "Bitte aktiviere",
+  "js_web_workers_error": "Dein Browser unterstützt keine Web Workers. Falls du Plugins wie JShelter installiert hast, deaktiviere sie bitte.",
+  "js_cookies_error": "Du musst Cookies zulassen, um fortzufahren. Überprüfe deine Browsereinstellungen und deine Erweiterungen zum Blockieren von Inhalten.",
+  "js_calculation_error": "Zugriff verweigert",
+  "js_calculation_error_msg": "Fehler bei der Berechnung der Prüfung:",
+  "oh_noes": "Zugriff verweigert",
+  "go_home": "Zur Startseite",
+  "cookies_disabled": "Du musst Cookies aktivieren, um fortzufahren. Überprüfe deine Browsereinstellungen und deine Erweiterungen zum Blockieren von Inhalten",
+  "internal_server_error": "Bitte lade die Seite neu und versuche es später erneut. Ungültige Anfrage",
+  "invalid_redirect": "Ungültige Weiterleitung",
+  "redirect_domain_not_allowed": "Weiterleitungs-Domain nicht erlaubt",
+  "client_error_browser": "Client-Fehler: Bitte stelle sicher, dass dein Browser aktuell ist, und versuche es später erneut",
+  "authorization_required": "Autorisierung erforderlich",
+  "image_alt_pensive": "Maskottchen Greedy",
+  "image_alt_reject": "Maskottchen Greedy",
+  "powered_by": "Betrieben mit"
+}
