@@ -1,6 +1,6 @@
 # Open Grind Anubis fork
 
-![Open Grind's Anubis challenge page: Greedy, a golden figure holding a scythe, under "Verifying your connection..." and a progress bar](.forgejo/opengrind.org-anubis-banner.avif)
+<img src=".forgejo/opengrind.org-anubis-banner.avif" alt="Open Grind's Anubis challenge page" width="600" height="449">
 
 Forked from https://github.com/VityaSchel/anubis-unbranded
 
